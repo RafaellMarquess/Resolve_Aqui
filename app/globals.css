@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@import "../src/styles/base.css";
+@import "../src/styles/buttons.css";
+@import "../src/styles/header.css";
+@import "../src/styles/hero.css";
+@import "../src/styles/searchbar.css";
+@import "../src/styles/rating.css";
+@import "../src/styles/sections.css";
+@import "../src/styles/categories.css";
+@import "../src/styles/pro-card.css";
+@import "../src/styles/how-it-works.css";
+@import "../src/styles/cta.css";
+@import "../src/styles/footer.css";
+@import "../src/styles/page-shell.css";
+@import "../src/styles/search.css";
+@import "../src/styles/category-picker.css";
+@import "../src/styles/favorites.css";
+@import "../src/styles/profile.css";
+@import "../src/styles/auth.css";
+@import "../src/styles/dashboard.css";
+@import "../src/styles/dialogs.css";
+@import "../src/styles/avatar.css";
+@import "../src/styles/toast.css";
+@import "../src/styles/photo-manager.css";
+
+@theme {
+  --color-navy: #172554;
+  --color-orange: #f97316;
+  --color-page: #f8fafc;
+}
